@@ -1,0 +1,321 @@
+[
+  {
+    "state": {
+      "incidents": [
+        {
+          "id": 2135,
+          "severity": 0.69,
+          "x": 0.7654666241997394,
+          "y": 0.20274922882740964
+        },
+        {
+          "id": 8483,
+          "severity": 0.9,
+          "x": 0.7179955369130057,
+          "y": 0.2717005964215039
+        },
+        {
+          "id": 9177,
+          "severity": 0.49,
+          "x": 0.9854335851348938,
+          "y": 0.9050792018184012
+        },
+        {
+          "id": 7137,
+          "severity": 0.51,
+          "x": 0.5799450796814116,
+          "y": 0.4432271999282045
+        }
+      ],
+      "resources": {
+        "ambulances": 3
+      },
+      "system_state": {
+        "hospital_capacity": 6,
+        "traffic_level": 0.48446815283063466
+      },
+      "ambulances": [
+        {
+          "id": 0,
+          "x": 0.2318959621833805,
+          "y": 0.6732709395396127,
+          "status": "idle"
+        },
+        {
+          "id": 1,
+          "x": 0.1959537946768537,
+          "y": 0.778780027634636,
+          "status": "idle"
+        },
+        {
+          "id": 2,
+          "x": 0.7538020469750428,
+          "y": 0.21076004809322357,
+          "status": "idle"
+        }
+      ],
+      "drift_flag": false
+    },
+    "action": {
+      "action": "dispatch ambulance",
+      "target": 7576,
+      "reason": "Conservative: low risk"
+    },
+    "reward": 0.5776592358468271,
+    "meta": {
+      "reward_breakdown": {
+        "resolved": 1,
+        "ignored": 1,
+        "overflow": 0,
+        "idle": 2,
+        "penalty": 0
+      },
+      "drift_flag": false
+    },
+    "done": false,
+    "reflection": "System stable. Current strategy effective."
+  },
+  {
+    "state": {
+      "incidents": [
+        {
+          "id": 2135,
+          "severity": 0.7899999999999999,
+          "x": 0.7654666241997394,
+          "y": 0.20274922882740964
+        },
+        {
+          "id": 9177,
+          "severity": 0.59,
+          "x": 0.9854335851348938,
+          "y": 0.9050792018184012
+        },
+        {
+          "id": 7137,
+          "severity": 0.61,
+          "x": 0.5799450796814116,
+          "y": 0.4432271999282045
+        }
+      ],
+      "resources": {
+        "ambulances": 3
+      },
+      "system_state": {
+        "hospital_capacity": 6,
+        "traffic_level": 0.48446815283063466
+      },
+      "ambulances": [
+        {
+          "id": 0,
+          "x": 0.2318959621833805,
+          "y": 0.6732709395396127,
+          "status": "idle"
+        },
+        {
+          "id": 1,
+          "x": 0.1959537946768537,
+          "y": 0.778780027634636,
+          "status": "idle"
+        },
+        {
+          "id": 2,
+          "x": 0.7538020469750428,
+          "y": 0.21076004809322357,
+          "status": "idle"
+        }
+      ],
+      "drift_flag": false
+    },
+    "action": {
+      "action": "dispatch ambulance",
+      "target": 8483,
+      "reason": "Greedy: highest severity"
+    },
+    "reward": 0.5776592358468271,
+    "meta": {
+      "reward_breakdown": {
+        "resolved": 1,
+        "ignored": 1,
+        "overflow": 0,
+        "idle": 2,
+        "penalty": 0
+      },
+      "drift_flag": false
+    },
+    "done": false,
+    "reflection": "System stable. Current strategy effective."
+  },
+  {
+    "state": {
+      "resources": {
+        "ambulances": 3
+      },
+      "system_state": {
+        "hospital_capacity": 6,
+        "traffic_level": 0.48446815283063466
+      },
+      "ambulances": [
+        {
+          "id": 0,
+          "x": 0.2318959621833805,
+          "y": 0.6732709395396127,
+          "status": "idle"
+        },
+        {
+          "id": 1,
+          "x": 0.1959537946768537,
+          "y": 0.778780027634636,
+          "status": "idle"
+        },
+        {
+          "id": 2,
+          "x": 0.7538020469750428,
+          "y": 0.21076004809322357,
+          "status": "idle"
+        }
+      ],
+      "drift_flag": true,
+      "incident_list": [
+        {
+          "id": 9177,
+          "severity": 0.69,
+          "x": 0.9854335851348938,
+          "y": 0.9050792018184012
+        },
+        {
+          "id": 7137,
+          "severity": 0.71,
+          "x": 0.5799450796814116,
+          "y": 0.4432271999282045
+        }
+      ]
+    },
+    "action": {
+      "action": "dispatch ambulance",
+      "target": 2135,
+      "reason": "Greedy: highest severity"
+    },
+    "reward": 0.5776592358468271,
+    "meta": {
+      "reward_breakdown": {
+        "resolved": 1,
+        "ignored": 1,
+        "overflow": 0,
+        "idle": 2,
+        "penalty": 0
+      },
+      "drift_flag": true
+    },
+    "done": false,
+    "reflection": "System stable. Current strategy effective."
+  },
+  {
+    "state": {
+      "resources": {
+        "ambulances": 3
+      },
+      "system_state": {
+        "hospital_capacity": 6,
+        "traffic_level": 0.48446815283063466
+      },
+      "ambulances": [
+        {
+          "id": 0,
+          "x": 0.2318959621833805,
+          "y": 0.6732709395396127,
+          "status": "idle"
+        },
+        {
+          "id": 1,
+          "x": 0.1959537946768537,
+          "y": 0.778780027634636,
+          "status": "idle"
+        },
+        {
+          "id": 2,
+          "x": 0.7538020469750428,
+          "y": 0.21076004809322357,
+          "status": "idle"
+        }
+      ],
+      "drift_flag": false,
+      "incident_list": [
+        {
+          "id": 9177,
+          "severity": 0.7899999999999999,
+          "x": 0.9854335851348938,
+          "y": 0.9050792018184012
+        }
+      ]
+    },
+    "action": {
+      "action": "dispatch ambulance",
+      "target": 7137,
+      "reason": "Adaptive: balancing risk"
+    },
+    "reward": 0.5776592358468271,
+    "meta": {
+      "reward_breakdown": {
+        "resolved": 1,
+        "ignored": 1,
+        "overflow": 0,
+        "idle": 2,
+        "penalty": 0
+      },
+      "drift_flag": false
+    },
+    "done": false,
+    "reflection": "System stable. Current strategy effective."
+  },
+  {
+    "state": {
+      "resources": {
+        "ambulances": 3
+      },
+      "system_state": {
+        "hospital_capacity": 6,
+        "traffic_level": 0.48446815283063466
+      },
+      "ambulances": [
+        {
+          "id": 0,
+          "x": 0.2318959621833805,
+          "y": 0.6732709395396127,
+          "status": "idle"
+        },
+        {
+          "id": 1,
+          "x": 0.1959537946768537,
+          "y": 0.778780027634636,
+          "status": "idle"
+        },
+        {
+          "id": 2,
+          "x": 0.7538020469750428,
+          "y": 0.21076004809322357,
+          "status": "idle"
+        }
+      ],
+      "drift_flag": false,
+      "incident_list": []
+    },
+    "action": {
+      "action": "dispatch ambulance",
+      "target": 9177,
+      "reason": "Conservative: low risk"
+    },
+    "reward": 3.577659235846827,
+    "meta": {
+      "reward_breakdown": {
+        "resolved": 1,
+        "ignored": 0,
+        "overflow": 0,
+        "idle": 2,
+        "penalty": 0
+      },
+      "drift_flag": false
+    },
+    "done": false,
+    "reflection": "System stable. Current strategy effective."
+  }
+]
